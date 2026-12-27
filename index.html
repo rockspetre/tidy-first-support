@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tidy First — Support</title>
+  <style>
+    :root {
+      --bg: #0D0F1C;
+      --surface: #151829;
+      --line: #22263D;
+      --text: #ECEAF6;
+      --text2: #AEB0C7;
+      --accent: #B7A8FF;
+      --mint: #6FE3B9;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #F6F4FB;
+        --surface: #FFFFFF;
+        --line: #E4DFF0;
+        --text: #17182B;
+        --text2: #4A4C66;
+        --accent: #5B4BD6;
+        --mint: #0C7350;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px 80px;
+    }
+    main { max-width: 680px; margin: 0 auto; }
+    h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.2rem; margin: 28px 0 8px; }
+    p, li { color: var(--text2); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin: 20px 0;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--mint);
+      margin-bottom: 10px;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 0.9rem;
+      color: var(--text2);
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">Tidy First for iOS</div>
+    <h1>Tidy first. Then your apps unlock.</h1>
+    <p>Tidy First locks distracting apps during your chosen hours until you tidy your spot and pass a quick on-device camera check.</p>
+
+    <div class="card">
+      <h2>Common Questions</h2>
+      <ul>
+        <li><strong>Do my photos leave my iPhone?</strong> Never. Clean reference photos are encrypted on your device, excluded from backups, and never uploaded. Live check frames stay in memory only and are never saved to disk.</li>
+        <li><strong>How do I cancel or manage Tidy First Pro?</strong> Subscriptions are managed by Apple. Open <em>iPhone Settings → Apple Account → Subscriptions → Tidy First</em>.</li>
+        <li><strong>How do I unlock apps in an emergency?</strong> You always have 2 weekly skips on Home, an Emergency Unlock in Settings, and iOS lets you revoke Screen Time access at any time.</li>
+        <li><strong>A check keeps disagreeing with me:</strong> Open the spot on Today and tap <em>Update clean photo</em> once the block ends, ideally in the lighting you usually tidy in.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Contact &amp; Support</h2>
+      <p>Need help, found a bug, or want to share feedback? Open an issue or reach out via our support repository:</p>
+      <p><a href="https://github.com/rockspetre/tidy-first-support/issues">github.com/rockspetre/tidy-first-support/issues</a></p>
+    </div>
+
+    <footer>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tidy First — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0D0F1C;
+      --surface: #151829;
+      --line: #22263D;
+      --text: #ECEAF6;
+      --text2: #AEB0C7;
+      --accent: #B7A8FF;
+      --mint: #6FE3B9;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #F6F4FB;
+        --surface: #FFFFFF;
+        --line: #E4DFF0;
+        --text: #17182B;
+        --text2: #4A4C66;
+        --accent: #5B4BD6;
+        --mint: #0C7350;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 20px 80px;
+    }
+    main { max-width: 680px; margin: 0 auto; }
+    h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+    p, li { color: var(--text2); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { font-size: 0.9rem; color: var(--text2); margin-bottom: 24px; }
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin: 20px 0;
+    }
+    .callout strong { color: var(--mint); }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 0.9rem;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Tidy First · Last updated: December 24, 2026</div>
+
+    <div class="callout">
+      <strong>Short version:</strong> Tidy First collects no personal data, has no accounts, runs no servers, and includes no third-party analytics or advertising SDKs. Everything stays on your iPhone.
+    </div>
+
+    <h2>1. Data We Do Not Collect</h2>
+    <p>Tidy First does not collect, transmit, sell, or share any personal information. We do not operate a backend server and do not track you across apps or websites.</p>
+
+    <h2>2. Camera &amp; Reference Photos</h2>
+    <ul>
+      <li><strong>Clean reference photos:</strong> Reference photos (and LiDAR depth maps on supported iPhones) of the spots you choose are stored strictly on your device in the app’s private container with iOS complete file protection enabled and excluded from iCloud and device backups.</li>
+      <li><strong>Camera checks &amp; Before/After reveal:</strong> Live camera frames are analyzed on-device in memory and never written to disk or uploaded. If a check finds clutter, that frame may remain briefly in memory (up to 4 hours, cleared on unlock) solely to show your private Before/After reveal on-device, and is only shared if you explicitly choose to share a win card.</li>
+    </ul>
+
+    <h2>3. Apple Screen Time (Family Controls)</h2>
+    <p>Tidy First uses Apple’s FamilyControls, ManagedSettings, and DeviceActivity frameworks to lock your chosen apps during your scheduled hours. Apple provides only opaque, privacy-preserving tokens—Tidy First never receives the names of your apps or any record of how you use them.</p>
+
+    <h2>4. Purchases</h2>
+    <p>In-app purchases and subscriptions (Tidy First Pro) are processed and verified directly by Apple through StoreKit 2. We never receive your payment details or Apple Account information.</p>
+
+    <h2>5. Diagnostics Export (Optional &amp; User-Initiated)</h2>
+    <p>You may optionally export your check history from <em>Settings → Check history</em> using the iOS share sheet. That file contains numeric scores and timestamps only—never photos or app names—and is only shared if you explicitly choose to send it.</p>
+
+    <h2>6. Deleting Your Data</h2>
+    <p>You can erase all locally stored spots, photos, and history at any time by deleting Tidy First from your iPhone.</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have questions about this Privacy Policy, please reach out via <a href="https://github.com/rockspetre/tidy-first-support/issues">github.com/rockspetre/tidy-first-support/issues</a>.</p>
+
+    <footer>
+      <a href="./">Support</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a>
+    </footer>
+  </main>
+</body>
+</html>
